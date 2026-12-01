@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"inverse-primary": "#6bd8cb", "on-primary-fixed": "#00201d", "on-surface": "#0b1c30", "surface-tint": "#006a61", "on-background": "#0b1c30", "on-secondary-container": "#5c647a", "on-error": "#ffffff", "error-container": "#ffdad6", "surface-container-high": "#dce9ff", "secondary-fixed-dim": "#bec6e0", outline: "#6d7a77", "on-primary-container": "#f4fffc", "tertiary-container": "#007bb9", "on-surface-variant": "#3d4947", primary: "#00685f", "inverse-on-surface": "#eaf1ff", "on-tertiary-fixed-variant": "#004b73", "on-secondary-fixed": "#131b2e", "surface-container-highest": "#d3e4fe", "on-tertiary-container": "#fdfcff", "surface-variant": "#d3e4fe", "surface-bright": "#f8f9ff", "on-tertiary-fixed": "#001d31", "primary-fixed-dim": "#6bd8cb", "primary-container": "#008378", "surface-container": "#e5eeff", surface: "#f8f9ff", "on-primary-fixed-variant": "#005049", "on-tertiary": "#ffffff", "surface-dim": "#cbdbf5", "secondary-container": "#dae2fd", "primary-fixed": "#89f5e7", error: "#ba1a1a", "surface-container-low": "#eff4ff", "secondary-fixed": "#dae2fd", tertiary: "#006194", "on-error-container": "#93000a", "on-secondary-fixed-variant": "#3f465c", secondary: "#565e74", "tertiary-fixed": "#cce5ff", "surface-container-lowest": "#ffffff", "inverse-surface": "#213145", "outline-variant": "#bcc9c6", "on-secondary": "#ffffff", "on-primary": "#ffffff", background: "#f8f9ff", "tertiary-fixed-dim": "#93ccff"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"margin-tablet": "2rem", "margin-desktop": "3rem", margin: "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", gutter: "1rem", "space-xl": "2.5rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "space-md": "1rem"}, fontFamily: {"headline-lg": ["Plus Jakarta Sans"], "body-md": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "label-md": ["Inter"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], headline: ["Plus Jakarta Sans"], display: ["Plus Jakarta Sans"], body: ["Inter"], label: ["Inter"]}, fontSize: {"headline-lg": ["32px", {lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600"}], "body-md": ["14px", {lineHeight: "22px", letterSpacing: "0em", fontWeight: "400"}], "headline-sm": ["18px", {lineHeight: "26px", letterSpacing: "0em", fontWeight: "600"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600"}], "label-md": ["12px", {lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600"}], "headline-lg-mobile": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "headline-xl-mobile": ["30px", {lineHeight: "38px", letterSpacing: "-0.015em", fontWeight: "700"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500"}], "body-sm": ["12px", {lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["16px", {lineHeight: "26px", letterSpacing: "0em", fontWeight: "400"}], "headline-xl": ["40px", {lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="MedAI Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAaEnlANCE65e7hxmBWgg8fGiSjJh14tcj9V6MGQvVTBJxhkmvYlyVzWzRa2lErCRAzWKrAQukhdM13tHjm5XnaW0dgO6DgBnEEi_2KRSSfrdF4T480zd2kvN2aKdg_ZlX_ugC75aBWUjsyHIcW-Jr8NLP3Vpy-wmfBuLUUDR3OUI5v7L0cXXJW4A_kHb8SQgEp3RfsvQizHMhrYk0C-uIV-x0KH320OC0GMVeMpOg"/><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">MedAI</span></div><div class="flex items-center gap-space-xs"><button aria-label="Toggle theme" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNPZ9IAsgjKjnhj1QkAQdRjOqlJivCQrPFdoZioQKvotaESAAxtgNRD8qnH1Q1jzVoDwXnjw9cEZS0TjDipPagKMDDmk-zO4Yk3N3bSo0lbffzh1Ukxb6nyoI5I0QalSQtRFveUHYU0Si0QGHBVUMGryzU1pG4DcH7b1W9avhKsCqXUiEjpXdD4jgZvyC7_9QRb6AolmkIZYOQ4dhLN2n6XaWJIqPx4nHWG4QdStY"/></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen px-margin"><div class="flex flex-col w-full">
+<!-- Sticky Specialty Filter Chips -->
+<div class="sticky top-0 z-30 -mx-margin px-margin py-space-sm bg-surface/90 backdrop-blur-md">
+<div class="flex items-center gap-space-sm overflow-x-auto no-scrollbar py-1">
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shrink-0 shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[16px]">check</span>
+        All Topics
+      </button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shrink-0 shadow-sm transition-colors hover:bg-surface-container">
+<span class="material-symbols-outlined text-[16px]">medical_services</span>
+        Internal Medicine
+      </button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shrink-0 shadow-sm transition-colors hover:bg-surface-container">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+        Cardiology
+      </button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shrink-0 shadow-sm transition-colors hover:bg-surface-container">
+<span class="material-symbols-outlined text-[16px]">nutrition</span>
+        Nutrition
+      </button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shrink-0 shadow-sm transition-colors hover:bg-surface-container">
+<span class="material-symbols-outlined text-[16px]">bedtime</span>
+        Sleep Health
+      </button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shrink-0 shadow-sm transition-colors hover:bg-surface-container">
+<span class="material-symbols-outlined text-[16px]">neurology</span>
+        Neurology
+      </button>
+</div>
+</div>
+<!-- Bento Grid Canvas -->
+<div class="flex flex-col gap-space-md mt-space-sm">
+<!-- Section Header: Daily Telemetry -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">ecg_heart</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Vitals &amp; Activity</h2>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-medium bg-primary-fixed/40 px-2 py-0.5 rounded-full">Live Sync</span>
+</div>
+<!-- 2x2 Telemetry Bento Grid -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Wellness Index -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Wellness Index</span>
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">88</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/100</span>
+</div>
+<span class="inline-flex items-center text-[11px] font-semibold text-primary">
+            +4% vs last week
+          </span>
+</div>
+<!-- Progress bar spark -->
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 88%;"></div>
+</div>
+</div>
+<!-- Resting Heart Rate -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Heart Rate</span>
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+</div>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">68</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">bpm</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Range 60–100</span>
+</div>
+<svg class="w-full h-4 text-emerald-600" fill="none" preserveaspectratio="none" viewbox="0 0 100 20">
+<path d="M0,10 L25,10 L30,3 L35,17 L40,6 L45,14 L50,10 L100,10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Sleep Quality -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Sleep Rest</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">nights_stay</span>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">7h 45m</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Deep: 2h 10m (28%)</span>
+</div>
+<div class="flex gap-1 h-1.5 w-full rounded-full overflow-hidden bg-surface-container">
+<div class="bg-tertiary w-1/4 rounded-l-full"></div>
+<div class="bg-tertiary-fixed-dim w-1/2"></div>
+<div class="bg-secondary-fixed-dim w-1/4 rounded-r-full"></div>
+</div>
+</div>
+<!-- Hydration -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Hydration</span>
+<span class="material-symbols-outlined text-primary text-[18px]">water_drop</span>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">1.8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 2.5L</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-medium">72% Completed</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 72%;"></div>
+</div>
+</div>
+</div>
+<!-- AI Clinical Copilot Workspace -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- AI Header Banner -->
+<div class="flex items-start gap-space-sm p-3 bg-surface-container-low rounded-lg">
+<div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center shrink-0 text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">AI Clinical Copilot</h3>
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified_user</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ready to evaluate symptoms with structured triage protocols.</p>
+</div>
+</div>
+<!-- Quick Action Prompt Chips -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Common Inquiries &amp; Symptoms</span>
+<div class="flex gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button class="px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface text-label-sm font-label-sm shrink-0 flex items-center gap-1 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[14px] text-primary">add_circle</span>
+            Dull chest tightness
+          </button>
+<button class="px-3 py-1.5 rounded-full bg-primary-fixed/40 text-on-surface text-label-sm font-label-sm shrink-0 flex items-center gap-1 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[14px] text-primary">add_circle</span>
+            Persistent migraine (3 days)
+          </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface text-label-sm font-label-sm shrink-0 flex items-center gap-1 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[14px] text-primary">add_circle</span>
+            Post-meal bloating
+          </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface text-label-sm font-label-sm shrink-0 flex items-center gap-1 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[14px] text-primary">add_circle</span>
+            Flu &amp; fever 38.2°C
+          </button>
+</div>
+</div>
+<!-- Structured Diagnostic Preview Card -->
+<div class="bg-surface-container-low/70 rounded-xl p-3.5 flex flex-col gap-3">
+<!-- Diagnosis Title & Badge -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+              Clinical Triage Preview
+            </span>
+<!-- Urgency Badge: Moderate -->
+<div class="flex items-center gap-1.5 bg-[#FFFBEB] text-[#92400E] px-2.5 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-[#F59E0B]"></span>
+<span class="font-label-sm text-label-sm font-semibold">Moderate Urgency</span>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+            Tension Headache vs Sinusitis
+          </h4>
+</div>
+<!-- Clinical Observations -->
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Diagnostic Rationale</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+            Tension-type characteristics detected with mild bilateral temporal pressure, exacerbated by screen luminance. Absence of neck rigidity reduces critical meningitis risk.
+          </p>
+</div>
+<!-- Recommended Steps -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Recommended Protocol:</span>
+<ul class="flex flex-col gap-1 text-on-surface font-body-sm text-body-sm pl-1">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
+<span>1. Targeted hydration (500ml) &amp; magnesium supplementation</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
+<span>2. 20-minute dark room screen rest protocol</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
+<span>3. Physician consultation if pain exceeds 72 continuous hours</span>
+</li>
+</ul>
+</div>
+<!-- CTA Live Session -->
+<button class="w-full mt-1 bg-primary hover:bg-primary-container text-on-primary py-2.5 px-4 rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+          Start Live AI Consultation
+        </button>
+</div>
+</div>
+<!-- Curated Observation Cards & Reminders -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Clinical Alerts &amp; Schedule</h3>
+<!-- Seasonal Allergy Alert -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0 text-on-secondary-container">
+<span class="material-symbols-outlined text-[20px]">air</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Seasonal Allergy Warning</span>
+<span class="font-label-sm text-label-sm text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full font-medium">Index: High</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Elevated oak &amp; cedar pollen today. Keep inhaler on hand.</p>
+</div>
+</div>
+<!-- Medication Schedule -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">medication</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Medication Reminder</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">12:30 PM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Vitamin D3 (2000 IU) + Omega-3 EPA/DHA with meal.</p>
+</div>
+<button aria-label="Mark as taken" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors shrink-0">
+<span class="material-symbols-outlined text-[18px]">done</span>
+</button>
+</div>
+</div><!-- Riwayat Hasil Lab & Biomarker Section -->
+<div class="flex flex-col gap-space-sm mt-1">
+<div class="flex items-center justify-between gap-2"><div class="flex items-center gap-2 min-w-0"><span class="material-symbols-outlined text-primary text-[20px]">vital_signs</span><h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">Riwayat Hasil Lab &amp; Biomarker</h3></div><div class="flex items-center gap-2 shrink-0"><button class="font-label-sm text-label-sm text-primary font-semibold hover:underline flex items-center gap-0.5" type="button">Lihat Semua (2)<span class="material-symbols-outlined text-[16px]">chevron_right</span></button></div></div>
+<div class="bg-surface-container-lowest border-2 border-dashed border-primary/40 hover:border-primary p-3.5 rounded-xl shadow-sm transition-all duration-200 hover:bg-surface-container-low/50 group cursor-pointer flex items-center justify-between gap-3"><div class="flex items-center gap-3 min-w-0"><div class="w-11 h-11 rounded-xl bg-primary-fixed/30 text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform"><span class="material-symbols-outlined text-[24px]">upload_file</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-1.5"><span class="font-label-lg text-label-lg font-semibold text-on-surface group-hover:text-primary transition-colors">Unggah Hasil Lab Baru</span><span class="font-label-sm text-[10px] uppercase font-bold text-primary bg-primary-fixed/40 px-1.5 py-0.2 rounded">AI OCR</span></div><p class="font-body-sm text-body-sm text-on-surface-variant truncate">Klik atau tarik file PDF / Foto hasil tes lab untuk ekstraksi otomatis</p></div></div><button class="shrink-0 bg-primary text-on-primary hover:bg-primary-container px-3.5 py-2 rounded-lg font-label-md text-label-md font-semibold flex items-center gap-1.5 shadow-sm active:scale-95 transition-all" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>Upload Lab</span></button></div><div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-slate-200/80 flex flex-col gap-3.5">
+<!-- Header & OCR Status -->
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">picture_as_pdf</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Hasil_Lab_&amp;_Resep_Klinik.pdf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">16 Okt 2024 • Lab Klinik Sehat Utama (2.4 MB)</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-emerald-600 bg-emerald-500/10 px-2 py-0.5 rounded-full font-semibold shrink-0">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+        AI OCR Verified
+      </span>
+</div>
+<!-- Metrik Biomarker Grid -->
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Hemoglobin -->
+<div class="bg-surface-container-low/70 rounded-lg p-2.5 flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Hemoglobin (Hb)</span>
+<span class="font-label-sm text-[11px] font-semibold text-emerald-600 bg-emerald-500/10 px-1.5 py-0.2 rounded">Normal</span>
+</div>
+<div class="my-1.5 flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">12.8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">g/dL</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Ref: 12.0 - 15.5 g/dL</span>
+</div>
+<!-- Leukosit -->
+<div class="bg-surface-container-low/70 rounded-lg p-2.5 flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Leukosit (WBC)</span>
+<span class="font-label-sm text-[11px] font-semibold text-emerald-600 bg-emerald-500/10 px-1.5 py-0.2 rounded">Normal</span>
+</div>
+<div class="my-1.5 flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">7.200</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/µL</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Ref: 4.500 - 11.000 /µL</span>
+</div>
+</div>
+<!-- Catatan AI Insight -->
+<div class="p-2.5 rounded-lg bg-primary-fixed/20 flex items-start gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5 shrink-0">psychology</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-primary font-semibold">AI Insight:</strong> Biomarker dalam batas optimal. Tidak terdeteksi tanda infeksi sistemik akut.
+      </p>
+</div>
+<!-- Tombol Aksi -->
+<div class="flex items-center gap-2 pt-0.5">
+<button class="flex-1 bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md py-2 px-3 rounded-lg flex items-center justify-center gap-1.5 transition-colors font-semibold" type="button">
+<span class="material-symbols-outlined text-[18px]">analytics</span>
+        Detail Analisis Lab
+      </button>
+<button aria-label="Unduh berkas lab" class="w-9 h-9 rounded-lg bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors shrink-0" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive micro-state for specialty chips
+  document.querySelectorAll('.no-scrollbar button').forEach(button => {
+    button.addEventListener('click', function() {
+      const parent = this.parentElement;
+      if (parent) {
+        parent.querySelectorAll('button').forEach(btn => {
+          btn.classList.remove('bg-primary', 'text-on-primary');
+          btn.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (icon && icon.textContent === 'check') {
+            icon.textContent = 'lens';
+          }
+        });
+        this.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        this.classList.add('bg-primary', 'text-on-primary');
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md font-semibold"><div class="flex justify-around items-center h-16 px-space-sm"><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[72px] h-12 transition-colors text-primary font-label-md font-semibold" data-path="ai-workspace" href="#"><span class="material-symbols-outlined text-[24px]">smart_toy</span><span class="font-label-sm text-label-sm">AI Workspace</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="skrining" href="#"><span class="material-symbols-outlined text-[24px]">assignment_turned_in</span><span class="font-label-sm text-label-sm">Skrining</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="jadwal" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm">Jadwal</span></a></div></nav>
+<!-- Backdrop Overlay & Bottom Sheet Modal for Lab Upload -->
+<div class="fixed inset-0 z-50 flex items-end justify-center bg-black/60 backdrop-blur-sm transition-opacity duration-300" id="upload-lab-modal">
+<!-- Bottom Sheet Container -->
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-t-3xl shadow-2xl border-t border-slate-100 flex flex-col max-h-[813px] overflow-hidden animate-in slide-in-from-bottom duration-300 pb-safe">
+<!-- Drag Handle Indicator -->
+<div class="w-full flex justify-center pt-3 pb-1.5 cursor-grab">
+<div class="w-12 h-1.5 rounded-full bg-slate-300"></div>
+</div>
+<!-- Header Modal -->
+<div class="px-5 pt-1 pb-3 flex items-start justify-between border-b border-slate-100">
+<div class="flex flex-col pr-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">upload_file</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Unggah Hasil Lab &amp; Resep</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pilih sumber berkas untuk dianalisis otomatis dengan AI OCR klinis</p>
+</div>
+<button aria-label="Tutup modal" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors shrink-0" id="close-lab-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Scrollable Modal Body -->
+<div class="px-5 py-4 flex flex-col gap-3.5 overflow-y-auto no-scrollbar">
+<!-- Pilihan Sumber Utama: 3 Card Options -->
+<div class="flex flex-col gap-2.5">
+<!-- Opsi 1: Kamera -->
+<label class="flex items-center gap-3.5 p-3.5 rounded-xl border border-primary/30 bg-primary-fixed/20 hover:border-primary cursor-pointer transition-all active:scale-[0.99] group relative">
+<input checked="" class="hidden" name="upload_source" type="radio" value="camera"/>
+<div class="w-11 h-11 rounded-xl bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors">Ambil Foto Kamera</span>
+<span class="font-label-sm text-[10px] uppercase font-bold text-primary bg-primary-fixed/40 px-2 py-0.5 rounded-full">Rekomendasi Cepat</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Foto langsung berkas fisik hasil cetak lab dengan pencahayaan cukup</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center shrink-0 bg-primary">
+<span class="material-symbols-outlined text-[14px] text-on-primary font-bold">check</span>
+</div>
+</label>
+<!-- Opsi 2: Galeri Foto -->
+<label class="flex items-center gap-3.5 p-3.5 rounded-xl border border-slate-200/90 bg-surface-container-low/50 hover:bg-surface-container-low hover:border-primary/50 cursor-pointer transition-all active:scale-[0.99] group">
+<input class="hidden" name="upload_source" type="radio" value="gallery"/>
+<div class="w-11 h-11 rounded-xl bg-surface-container text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">photo_library</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface group-hover:text-primary transition-colors">Pilih dari Galeri Foto</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Unggah foto hasil lab berupa JPG/PNG yang sudah tersimpan</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></div>
+</label>
+<!-- Opsi 3: Berkas Digital PDF -->
+<label class="flex items-center gap-3.5 p-3.5 rounded-xl border border-slate-200/90 bg-surface-container-low/50 hover:bg-surface-container-low hover:border-primary/50 cursor-pointer transition-all active:scale-[0.99] group">
+<input class="hidden" name="upload_source" type="radio" value="pdf"/>
+<div class="w-11 h-11 rounded-xl bg-surface-container text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">picture_as_pdf</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface group-hover:text-primary transition-colors">Pilih Dokumen PDF</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Unggah berkas digital PDF asli dari lab / rumah sakit</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></div>
+</label>
+</div>
+<!-- Drag & Drop Dropzone Mini -->
+<div class="border-2 border-dashed border-primary/40 hover:border-primary rounded-xl p-4 bg-surface-container-low/30 hover:bg-surface-container-low/60 flex flex-col items-center justify-center text-center gap-1.5 cursor-pointer transition-all">
+<div class="w-9 h-9 rounded-full bg-primary-fixed/30 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+</div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">
+          Atau seret &amp; lepas berkas ke sini
+        </div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">
+          Maksimal 15 MB • PDF, JPG, PNG terenkripsi HIPAA 256-bit
+        </span>
+</div>
+<!-- Security & AI Privacy Disclaimer -->
+<div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container-low text-on-surface-variant text-[11px] font-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">lock</span>
+<span>Data rekam medis Anda dienkripsi end-to-end dan hanya digunakan untuk analisis klinis pribadi.</span>
+</div>
+</div>
+<!-- Modal Footer Action Buttons -->
+<div class="px-5 pt-3 pb-5 bg-surface-container-lowest border-t border-slate-100 flex items-center gap-3">
+<button class="w-1/3 py-2.5 px-4 rounded-xl border border-outline-variant hover:bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold transition-colors text-center" id="cancel-lab-modal-btn" type="button">
+        Batal
+      </button>
+<button class="flex-1 py-2.5 px-4 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm transition-transform active:scale-[0.98] flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">neurology</span>
+<span>Lanjutkan Analisis AI</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const modal = document.getElementById('upload-lab-modal');
+    const closeBtn = document.getElementById('close-lab-modal-btn');
+    const cancelBtn = document.getElementById('cancel-lab-modal-btn');
+
+    function closeModal() {
+      if (modal) modal.style.display = 'none';
+    }
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) closeModal();
+      });
+    }
+
+    // Radio toggle highlight micro-interaction
+    const labels = modal.querySelectorAll('label');
+    labels.forEach(lbl => {
+      lbl.addEventListener('click', function() {
+        labels.forEach(l => {
+          l.classList.remove('border-primary/30', 'bg-primary-fixed/20');
+          l.classList.add('border-slate-200/90', 'bg-surface-container-low/50');
+          const radioDot = l.querySelector('.w-5.h-5');
+          if (radioDot) {
+            radioDot.className = 'w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0';
+            radioDot.innerHTML = '';
+          }
+        });
+        this.classList.remove('border-slate-200/90', 'bg-surface-container-low/50');
+        this.classList.add('border-primary/30', 'bg-primary-fixed/20');
+        const dot = this.querySelector('.w-5.h-5');
+        if (dot) {
+          dot.className = 'w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center shrink-0 bg-primary';
+          dot.innerHTML = '<span class="material-symbols-outlined text-[14px] text-on-primary font-bold">check</span>';
+        }
+      });
+    });
+  })();
+</script></body></html>

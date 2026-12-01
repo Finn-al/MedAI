@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"inverse-primary": "#6bd8cb", "on-primary-fixed": "#00201d", "on-surface": "#0b1c30", "surface-tint": "#006a61", "on-background": "#0b1c30", "on-secondary-container": "#5c647a", "on-error": "#ffffff", "error-container": "#ffdad6", "surface-container-high": "#dce9ff", "secondary-fixed-dim": "#bec6e0", outline: "#6d7a77", "on-primary-container": "#f4fffc", "tertiary-container": "#007bb9", "on-surface-variant": "#3d4947", primary: "#00685f", "inverse-on-surface": "#eaf1ff", "on-tertiary-fixed-variant": "#004b73", "on-secondary-fixed": "#131b2e", "surface-container-highest": "#d3e4fe", "on-tertiary-container": "#fdfcff", "surface-variant": "#d3e4fe", "surface-bright": "#f8f9ff", "on-tertiary-fixed": "#001d31", "primary-fixed-dim": "#6bd8cb", "primary-container": "#008378", "surface-container": "#e5eeff", surface: "#f8f9ff", "on-primary-fixed-variant": "#005049", "on-tertiary": "#ffffff", "surface-dim": "#cbdbf5", "secondary-container": "#dae2fd", "primary-fixed": "#89f5e7", error: "#ba1a1a", "surface-container-low": "#eff4ff", "secondary-fixed": "#dae2fd", tertiary: "#006194", "on-error-container": "#93000a", "on-secondary-fixed-variant": "#3f465c", secondary: "#565e74", "tertiary-fixed": "#cce5ff", "surface-container-lowest": "#ffffff", "inverse-surface": "#213145", "outline-variant": "#bcc9c6", "on-secondary": "#ffffff", "on-primary": "#ffffff", background: "#f8f9ff", "tertiary-fixed-dim": "#93ccff"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"margin-tablet": "2rem", "margin-desktop": "3rem", margin: "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", gutter: "1rem", "space-xl": "2.5rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "space-md": "1rem"}, fontFamily: {"headline-lg": ["Plus Jakarta Sans"], "body-md": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "label-md": ["Inter"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], headline: ["Plus Jakarta Sans"], display: ["Plus Jakarta Sans"], body: ["Inter"], label: ["Inter"]}, fontSize: {"headline-lg": ["32px", {lineHeight: "40px", letterSpacing: "-0.015em", fontWeight: "600"}], "body-md": ["14px", {lineHeight: "22px", letterSpacing: "0em", fontWeight: "400"}], "headline-sm": ["18px", {lineHeight: "26px", letterSpacing: "0em", fontWeight: "600"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600"}], "label-md": ["12px", {lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600"}], "headline-lg-mobile": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "headline-xl-mobile": ["30px", {lineHeight: "38px", letterSpacing: "-0.015em", fontWeight: "700"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500"}], "body-sm": ["12px", {lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["16px", {lineHeight: "26px", letterSpacing: "0em", fontWeight: "400"}], "headline-xl": ["40px", {lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="MedAI Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAaEnlANCE65e7hxmBWgg8fGiSjJh14tcj9V6MGQvVTBJxhkmvYlyVzWzRa2lErCRAzWKrAQukhdM13tHjm5XnaW0dgO6DgBnEEi_2KRSSfrdF4T480zd2kvN2aKdg_ZlX_ugC75aBWUjsyHIcW-Jr8NLP3Vpy-wmfBuLUUDR3OUI5v7L0cXXJW4A_kHb8SQgEp3RfsvQizHMhrYk0C-uIV-x0KH320OC0GMVeMpOg"/><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">MedAI</span></div><div class="flex items-center gap-space-xs"><button aria-label="Toggle theme" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNPZ9IAsgjKjnhj1QkAQdRjOqlJivCQrPFdoZioQKvotaESAAxtgNRD8qnH1Q1jzVoDwXnjw9cEZS0TjDipPagKMDDmk-zO4Yk3N3bSo0lbffzh1Ukxb6nyoI5I0QalSQtRFveUHYU0Si0QGHBVUMGryzU1pG4DcH7b1W9avhKsCqXUiEjpXdD4jgZvyC7_9QRb6AolmkIZYOQ4dhLN2n6XaWJIqPx4nHWG4QdStY"/></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen px-margin"><div class="flex flex-col w-full pb-6">
+<!-- Top App Navigation & Step Context -->
+<div class="flex flex-col w-full mb-3">
+<div class="flex items-center justify-between py-1">
+<button aria-label="Kembali ke kamera" class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center hover:bg-surface-container active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</button>
+<div class="flex flex-col items-center text-center">
+<h1 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Preview &amp; Konfirmasi Foto</h1>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Langkah 2 dari 3</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">• Pemeriksaan Kualitas</span>
+</div>
+</div>
+<button aria-label="Tips pencahayaan" class="w-10 h-10 rounded-full bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-fixed hover:text-on-primary-fixed transition-all shadow-sm active:scale-95" id="tipsBtn" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">help</span>
+</button>
+</div>
+<!-- Collapsible Tips Notification Panel -->
+<div class="hidden mt-2 p-3 bg-surface-container-low rounded-xl shadow-sm text-on-surface-variant transition-all duration-300" id="tipsPanel">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">tips_and_updates</span>
+<div class="flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold">Tips OCR Berhasil 100%:</p>
+<p class="font-body-sm text-body-sm mt-0.5">Pastikan dokumen lab diletakkan di alas datar kontras, hindari bayangan tangan, dan pastikan teks tabel hasil tes tampak tegas.</p>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1" id="closeTipsBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Document Scanner Viewport Card -->
+<div class="relative w-full rounded-2xl bg-inverse-surface shadow-md overflow-hidden flex flex-col items-center justify-center min-h-[340px] select-none p-3.5">
+<!-- Ambient Scanner Grid Background Effect -->
+<div class="absolute inset-0 opacity-15 pointer-events-none bg-[radial-gradient(#89f5e7_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<!-- Scanner Top Status Bar Pill -->
+<div class="relative z-20 w-full flex items-center justify-between mb-2 px-1">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-[11px] font-semibold text-primary">Deteksi Tepi: Terbaca Sempurna</span>
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-md text-on-primary font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-primary-fixed">aspect_ratio</span>
+<span>A4 Format</span>
+</div>
+</div>
+<!-- Document Bounding Box Frame with Medical Teal Handles -->
+<div class="relative z-10 w-full max-w-[320px] bg-surface-container-lowest rounded-xl shadow-2xl p-4 transition-all duration-300 transform" id="documentFrame">
+<!-- Interactive Medical Teal Corner Crop Anchors -->
+<div class="absolute -top-1.5 -left-1.5 w-4 h-4 rounded-tl-lg bg-primary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-surface-container-lowest rounded-full"></div>
+</div>
+<div class="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-tr-lg bg-primary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-surface-container-lowest rounded-full"></div>
+</div>
+<div class="absolute -bottom-1.5 -left-1.5 w-4 h-4 rounded-bl-lg bg-primary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-surface-container-lowest rounded-full"></div>
+</div>
+<div class="absolute -bottom-1.5 -right-1.5 w-4 h-4 rounded-br-lg bg-primary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 bg-surface-container-lowest rounded-full"></div>
+</div>
+<!-- Laser Scan Sweep Line (Ambient Animated Indicator) -->
+<div class="absolute inset-x-2 top-0 h-0.5 bg-gradient-to-r from-transparent via-primary-fixed to-transparent opacity-75 shadow-[0_0_12px_#6bd8cb] animate-pulse pointer-events-none"></div>
+<!-- Real Document Content Representation -->
+<div class="flex flex-col text-on-surface font-body-sm transition-all duration-200" id="docTextContent">
+<!-- Clinic Letterhead Header -->
+<div class="flex items-center justify-between pb-2 mb-2 bg-surface-container-low rounded-lg p-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-primary text-on-primary flex items-center justify-center font-bold text-xs shadow-sm">
+<span class="material-symbols-outlined text-[16px]">local_hospital</span>
+</div>
+<div>
+<div class="font-label-md text-label-md font-bold text-on-surface leading-none">LAB KLINIK DIAGNOSTIKA SEHAT</div>
+<div class="font-label-sm text-[10px] text-on-surface-variant mt-0.5">SIP: 446.1/089/DKS/2024 • No: LB-889210</div>
+</div>
+</div>
+<span class="font-label-sm text-[10px] font-bold text-primary bg-primary-fixed/40 px-1.5 py-0.5 rounded">HEMATOLOGI</span>
+</div>
+<!-- Patient Demographics Bar -->
+<div class="grid grid-cols-2 gap-2 text-[11px] font-label-sm text-on-surface-variant bg-surface-container-low/40 rounded-lg p-1.5 mb-2.5">
+<div><span class="font-normal text-outline">Pasien:</span> <span class="font-semibold text-on-surface">Tn. Bagus P. (38 Th)</span></div>
+<div><span class="font-normal text-outline">Tgl Sampel:</span> <span class="font-semibold text-on-surface">18 Feb 2025, 08:15</span></div>
+</div>
+<!-- Realistic Blood Test Results Table Mini -->
+<div class="flex flex-col gap-1.5">
+<div class="grid grid-cols-3 text-[10px] font-bold text-outline pb-1 bg-surface-container-high/40 px-2 py-1 rounded">
+<span>PARAMETER</span>
+<span class="text-center">HASIL</span>
+<span class="text-right">RUJUKAN</span>
+</div>
+<!-- Parameter Row 1: Hb -->
+<div class="grid grid-cols-3 text-[11px] items-center px-2 py-0.5 rounded hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-on-surface">Hemoglobin</span>
+<span class="text-center font-bold text-primary">14.2 g/dL</span>
+<span class="text-right text-[10px] text-on-surface-variant">13.2 - 17.3</span>
+</div>
+<!-- Parameter Row 2: Leukosit -->
+<div class="grid grid-cols-3 text-[11px] items-center px-2 py-0.5 rounded hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-on-surface">Leukosit</span>
+<span class="text-center font-bold text-on-surface">7.800 /µL</span>
+<span class="text-right text-[10px] text-on-surface-variant">3.800 - 10.600</span>
+</div>
+<!-- Parameter Row 3: Eritrosit -->
+<div class="grid grid-cols-3 text-[11px] items-center px-2 py-0.5 rounded hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-on-surface">Eritrosit</span>
+<span class="text-center font-bold text-on-surface">4.88 jt/µL</span>
+<span class="text-right text-[10px] text-on-surface-variant">4.40 - 5.90</span>
+</div>
+<!-- Parameter Row 4: Trombosit -->
+<div class="grid grid-cols-3 text-[11px] items-center px-2 py-0.5 rounded hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-on-surface">Trombosit</span>
+<span class="text-center font-bold text-primary">264.000 /µL</span>
+<span class="text-right text-[10px] text-on-surface-variant">150k - 440k</span>
+</div>
+<!-- Parameter Row 5: Hematokrit -->
+<div class="grid grid-cols-3 text-[11px] items-center px-2 py-0.5 rounded hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-on-surface">Hematokrit</span>
+<span class="text-center font-bold text-on-surface">42.5 %</span>
+<span class="text-right text-[10px] text-on-surface-variant">40.0 - 52.0</span>
+</div>
+</div>
+<!-- Stamp & Signature Micro Graphic -->
+<div class="flex items-center justify-between pt-2 mt-2 bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 text-primary text-[10px] font-label-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span>Dokumen Digital Resmi</span>
+</div>
+<div class="w-16 h-4 bg-surface-container rounded-sm flex items-center justify-center text-[9px] text-on-surface-variant font-mono">
+            DR. SP.PK [✓]
+          </div>
+</div>
+</div>
+</div>
+<!-- Floating Document Quick Adjustment Toolbar -->
+<div class="relative z-20 flex items-center gap-2 mt-3 p-1.5 bg-surface-container-lowest/90 backdrop-blur-md rounded-full shadow-lg">
+<!-- Rotate 90 deg -->
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full text-on-surface hover:bg-surface-container text-label-sm font-label-sm transition-all active:scale-95" id="rotateBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">rotate_right</span>
+<span>Putar 90°</span>
+</button>
+<div class="w-px h-4 bg-outline-variant/40"></div>
+<!-- Manual Crop Bounds Adjuster -->
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full text-on-surface hover:bg-surface-container text-label-sm font-label-sm transition-all active:scale-95" id="cropToggleBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">crop</span>
+<span>Ubah Sudut</span>
+</button>
+<div class="w-px h-4 bg-outline-variant/40"></div>
+<!-- Enhance Filter Toggle -->
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full text-on-surface hover:bg-surface-container text-label-sm font-label-sm transition-all active:scale-95" id="enhanceToggleBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_fix_high</span>
+<span id="enhanceLabel">Pencerah</span>
+</button>
+</div>
+</div>
+<!-- AI Quality Diagnostics Pre-scan Card -->
+<div class="mt-4 bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed/40 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">neurology</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Analisis Kualitas AI</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Evaluasi ketajaman &amp; keterbacaan data</p>
+</div>
+</div>
+<!-- Score Badge -->
+<div class="flex items-center gap-1.5 px-3 py-1 bg-primary-fixed/30 rounded-full">
+<span class="font-headline-sm text-headline-sm font-bold text-primary leading-none">96%</span>
+<span class="font-label-sm text-[11px] font-semibold text-primary">Prima</span>
+</div>
+</div>
+<!-- Progress Meter Bar -->
+<div class="w-full bg-surface-container rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full transition-all duration-700 w-[96%]"></div>
+</div>
+<!-- 3 Validated Instant Checks -->
+<div class="grid grid-cols-1 gap-2 pt-1">
+<div class="flex items-center justify-between py-1.5 px-3 rounded-xl bg-surface-container-low/60">
+<div class="flex items-center gap-2.5">
+<div class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[14px] font-bold">check</span>
+</div>
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Pencahayaan rata &amp; bebas kilau silau (glare)</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Optimal</span>
+</div>
+<div class="flex items-center justify-between py-1.5 px-3 rounded-xl bg-surface-container-low/60">
+<div class="flex items-center gap-2.5">
+<div class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[14px] font-bold">check</span>
+</div>
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Fokus tajam, karakter teks terbaca jelas</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Tajam</span>
+</div>
+<div class="flex items-center justify-between py-1.5 px-3 rounded-xl bg-surface-container-low/60">
+<div class="flex items-center gap-2.5">
+<div class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[14px] font-bold">check</span>
+</div>
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Semua 4 sudut kertas tampak tanpa terpotong</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Lengkap</span>
+</div>
+</div>
+</div>
+<!-- Document Type Selector Chips -->
+<div class="mt-4 bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Konfirmasi Kategori Dokumen</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Membantu Akurasi AI</span>
+</div>
+<div class="flex flex-wrap gap-2" id="docTypeContainer">
+<!-- Chip 1: Lab Test (Active Default) -->
+<button class="doc-chip flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-label-md text-label-md transition-all active:scale-95 bg-primary text-on-primary shadow-sm font-bold" data-type="lab" type="button">
+<span class="material-symbols-outlined text-[18px]">biotech</span>
+<span>Hasil Tes Lab / Darah</span>
+</button>
+<!-- Chip 2: Prescription -->
+<button class="doc-chip flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-label-md text-label-md transition-all active:scale-95 bg-surface-container-low text-on-surface hover:bg-surface-container" data-type="resep" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">prescriptions</span>
+<span>Resep Obat Dokter</span>
+</button>
+<!-- Chip 3: Other -->
+<button class="doc-chip flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-label-md text-label-md transition-all active:scale-95 bg-surface-container-low text-on-surface hover:bg-surface-container" data-type="lainnya" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">description</span>
+<span>Rujukan / Resume Medis</span>
+</button>
+</div>
+</div>
+<!-- Security & HIPAA Privacy Strip -->
+<div class="mt-3 flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-surface-container-low text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">shield_lock</span>
+<p class="font-label-sm text-label-sm leading-tight">
+<span class="font-semibold text-on-surface">Privasi Terjamin:</span> Enkripsi standar HIPAA 256-bit. Foto langsung diproses dan tidak dibagikan ke pihak ketiga.
+    </p>
+</div>
+<!-- Sticky Bottom Confirmation Action Bar -->
+<div class="mt-4 pt-2 flex items-center gap-2.5 w-full">
+<!-- Secondary: Retake Photo -->
+<button class="w-2/5 py-3 px-3 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg font-semibold shadow-sm transition-all active:scale-95 flex items-center justify-center gap-1.5" id="retakeBtn" type="button">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">photo_camera</span>
+<span>Foto Ulang</span>
+</button>
+<!-- Primary Action: Process with AI OCR -->
+<button class="w-3/5 py-3 px-3 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all active:scale-95 flex items-center justify-center gap-2" id="processBtn" type="button">
+<span class="material-symbols-outlined text-[20px] animate-spin-slow">neurology</span>
+<div class="flex flex-col items-start leading-tight">
+<span>Proses AI OCR</span>
+</div>
+<span class="ml-auto font-label-sm text-[10px] bg-primary-container/80 text-on-primary px-2 py-0.5 rounded-full font-medium">~3 dtk</span>
+</button>
+</div>
+<!-- Toast Notification Dynamic Microinteraction -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none transition-all duration-300 opacity-0 transform translate-y-4" id="actionToast">
+<div class="bg-inverse-surface text-inverse-on-surface px-4 py-2 rounded-full font-label-md text-label-md shadow-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[18px]">info</span>
+<span id="toastMsg">Tindakan diterapkan</span>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    let rotationDegree = 0;
+    let isEnhanced = false;
+    let isCropping = false;
+
+    const frame = document.getElementById('documentFrame');
+    const rotateBtn = document.getElementById('rotateBtn');
+    const enhanceBtn = document.getElementById('enhanceToggleBtn');
+    const enhanceLabel = document.getElementById('enhanceLabel');
+    const cropBtn = document.getElementById('cropToggleBtn');
+    const tipsBtn = document.getElementById('tipsBtn');
+    const tipsPanel = document.getElementById('tipsPanel');
+    const closeTipsBtn = document.getElementById('closeTipsBtn');
+    const processBtn = document.getElementById('processBtn');
+    const retakeBtn = document.getElementById('retakeBtn');
+    const toast = document.getElementById('actionToast');
+    const toastMsg = document.getElementById('toastMsg');
+    const docChips = document.querySelectorAll('.doc-chip');
+
+    function showToast(msg) {
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-4');
+      }, 2200);
+    }
+
+    // 1. Rotate Document
+    if (rotateBtn && frame) {
+      rotateBtn.addEventListener('click', () => {
+        rotationDegree = (rotationDegree + 90) % 360;
+        frame.style.transform = `rotate(${rotationDegree}deg)`;
+        showToast(`Dokumen diputar ${rotationDegree}°`);
+      });
+    }
+
+    // 2. Enhance Contrast Filter
+    if (enhanceBtn && frame) {
+      enhanceBtn.addEventListener('click', () => {
+        isEnhanced = !isEnhanced;
+        if (isEnhanced) {
+          frame.style.filter = 'contrast(125%) brightness(105%)';
+          enhanceBtn.classList.add('bg-primary-fixed/40', 'text-primary');
+          enhanceLabel.textContent = 'Aktif (Tajam)';
+          showToast('Filter Pencerah & Kontras Aktif');
+        } else {
+          frame.style.filter = 'none';
+          enhanceBtn.classList.remove('bg-primary-fixed/40', 'text-primary');
+          enhanceLabel.textContent = 'Pencerah';
+          showToast('Filter Pencerah Dimatikan');
+        }
+      });
+    }
+
+    // 3. Crop / Corner Adjuster Simulation
+    if (cropBtn && frame) {
+      cropBtn.addEventListener('click', () => {
+        isCropping = !isCropping;
+        const handles = frame.querySelectorAll('.w-4.h-4');
+        if (isCropping) {
+          cropBtn.classList.add('bg-primary-fixed/40', 'text-primary');
+          handles.forEach(h => {
+            h.classList.add('scale-125', 'bg-primary-container');
+          });
+          showToast('Mode geser 4 sudut aktif');
+        } else {
+          cropBtn.classList.remove('bg-primary-fixed/40', 'text-primary');
+          handles.forEach(h => {
+            h.classList.remove('scale-125', 'bg-primary-container');
+          });
+          showToast('Sudut dokumen terkunci');
+        }
+      });
+    }
+
+    // 4. Tips Toggle
+    if (tipsBtn && tipsPanel) {
+      tipsBtn.addEventListener('click', () => {
+        tipsPanel.classList.toggle('hidden');
+      });
+    }
+    if (closeTipsBtn && tipsPanel) {
+      closeTipsBtn.addEventListener('click', () => {
+        tipsPanel.classList.add('hidden');
+      });
+    }
+
+    // 5. Category Selection Chips
+    docChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        docChips.forEach(c => {
+          c.className = 'doc-chip flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-label-md text-label-md transition-all active:scale-95 bg-surface-container-low text-on-surface hover:bg-surface-container';
+          const icon = c.querySelector('.material-symbols-outlined');
+          if (icon) icon.className = 'material-symbols-outlined text-[18px] text-primary';
+        });
+
+        chip.className = 'doc-chip flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-label-md text-label-md transition-all active:scale-95 bg-primary text-on-primary shadow-sm font-bold';
+        const activeIcon = chip.querySelector('.material-symbols-outlined');
+        if (activeIcon) activeIcon.className = 'material-symbols-outlined text-[18px] text-on-primary';
+        
+        showToast(`Kategori: ${chip.textContent.trim()}`);
+      });
+    });
+
+    // 6. Retake Button Mock
+    if (retakeBtn) {
+      retakeBtn.addEventListener('click', () => {
+        showToast('Membuka kamera untuk foto ulang...');
+      });
+    }
+
+    // 7. Process AI OCR Mock
+    if (processBtn) {
+      processBtn.addEventListener('click', () => {
+        processBtn.disabled = true;
+        processBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px] animate-spin">progress_activity</span>
+          <span>Menganalisis Klinis...</span>
+        `;
+        showToast('AI OCR sedang mengekstraksi nilai lab...');
+        setTimeout(() => {
+          processBtn.disabled = false;
+          processBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[20px]">check_circle</span>
+            <span>Ekstraksi Selesai!</span>
+          `;
+          showToast('12 Parameter Hematologi Terverifikasi');
+        }, 2200);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md font-semibold"><div class="flex justify-around items-center h-16 px-space-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="ai-workspace" href="#"><span class="material-symbols-outlined text-[24px]">smart_toy</span><span class="font-label-sm text-label-sm">AI Workspace</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="skrining" href="#"><span class="material-symbols-outlined text-[24px]">assignment_turned_in</span><span class="font-label-sm text-label-sm">Skrining</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[72px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="jadwal" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm">Jadwal</span></a></div></nav>
+<!-- Backdrop Overlay & Bottom Sheet Modal for Lab Upload -->
+<div class="fixed inset-0 z-50 flex items-end justify-center bg-black/60 backdrop-blur-sm transition-opacity duration-300" id="upload-lab-modal">
+<!-- Bottom Sheet Container -->
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-t-3xl shadow-2xl border-t border-slate-100 flex flex-col max-h-[813px] overflow-hidden animate-in slide-in-from-bottom duration-300 pb-safe">
+<!-- Drag Handle Indicator -->
+<div class="w-full flex justify-center pt-3 pb-1.5 cursor-grab">
+<div class="w-12 h-1.5 rounded-full bg-slate-300"></div>
+</div>
+<!-- Header Modal -->
+<div class="px-5 pt-1 pb-3 flex items-start justify-between border-b border-slate-100">
+<div class="flex flex-col pr-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">upload_file</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Unggah Hasil Lab &amp; Resep</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pilih sumber berkas untuk dianalisis otomatis dengan AI OCR klinis</p>
+</div>
+<button aria-label="Tutup modal" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors shrink-0" id="close-lab-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Scrollable Modal Body -->
+<div class="px-5 py-4 flex flex-col gap-3.5 overflow-y-auto no-scrollbar">
+<!-- Pilihan Sumber Utama: 3 Card Options -->
+<div class="flex flex-col gap-2.5">
+<!-- Opsi 1: Kamera -->
+<label class="flex items-center gap-3.5 p-3.5 rounded-xl border border-primary/30 bg-primary-fixed/20 hover:border-primary cursor-pointer transition-all active:scale-[0.99] group relative">
+<input checked="" class="hidden" name="upload_source" type="radio" value="camera"/>
+<div class="w-11 h-11 rounded-xl bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1.5">
+<span class="font-label-lg text-label-lg font-bold text-on-surface group-hover:text-primary transition-colors">Ambil Foto Kamera</span>
+<span class="font-label-sm text-[10px] uppercase font-bold text-primary bg-primary-fixed/40 px-2 py-0.5 rounded-full">Rekomendasi Cepat</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Foto langsung berkas fisik hasil cetak lab dengan pencahayaan cukup</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center shrink-0 bg-primary">
+<span class="material-symbols-outlined text-[14px] text-on-primary font-bold">check</span>
+</div>
+</label>
+<!-- Opsi 2: Galeri Foto -->
+<label class="flex items-center gap-3.5 p-3.5 rounded-xl border border-slate-200/90 bg-surface-container-low/50 hover:bg-surface-container-low hover:border-primary/50 cursor-pointer transition-all active:scale-[0.99] group">
+<input class="hidden" name="upload_source" type="radio" value="gallery"/>
+<div class="w-11 h-11 rounded-xl bg-surface-container text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">photo_library</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface group-hover:text-primary transition-colors">Pilih dari Galeri Foto</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Unggah foto hasil lab berupa JPG/PNG yang sudah tersimpan</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></div>
+</label>
+<!-- Opsi 3: Berkas Digital PDF -->
+<label class="flex items-center gap-3.5 p-3.5 rounded-xl border border-slate-200/90 bg-surface-container-low/50 hover:bg-surface-container-low hover:border-primary/50 cursor-pointer transition-all active:scale-[0.99] group">
+<input class="hidden" name="upload_source" type="radio" value="pdf"/>
+<div class="w-11 h-11 rounded-xl bg-surface-container text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[24px]">picture_as_pdf</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface group-hover:text-primary transition-colors">Pilih Dokumen PDF</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Unggah berkas digital PDF asli dari lab / rumah sakit</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0"></div>
+</label>
+</div>
+<!-- Drag & Drop Dropzone Mini -->
+<div class="border-2 border-dashed border-primary/40 hover:border-primary rounded-xl p-4 bg-surface-container-low/30 hover:bg-surface-container-low/60 flex flex-col items-center justify-center text-center gap-1.5 cursor-pointer transition-all">
+<div class="w-9 h-9 rounded-full bg-primary-fixed/30 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+</div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">
+          Atau seret &amp; lepas berkas ke sini
+        </div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">
+          Maksimal 15 MB • PDF, JPG, PNG terenkripsi HIPAA 256-bit
+        </span>
+</div>
+<!-- Security & AI Privacy Disclaimer -->
+<div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container-low text-on-surface-variant text-[11px] font-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">lock</span>
+<span>Data rekam medis Anda dienkripsi end-to-end dan hanya digunakan untuk analisis klinis pribadi.</span>
+</div>
+</div>
+<!-- Modal Footer Action Buttons -->
+<div class="px-5 pt-3 pb-5 bg-surface-container-lowest border-t border-slate-100 flex items-center gap-3">
+<button class="w-1/3 py-2.5 px-4 rounded-xl border border-outline-variant hover:bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold transition-colors text-center" id="cancel-lab-modal-btn" type="button">
+        Batal
+      </button>
+<button class="flex-1 py-2.5 px-4 rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm transition-transform active:scale-[0.98] flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">neurology</span>
+<span>Lanjutkan Analisis AI</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const modal = document.getElementById('upload-lab-modal');
+    const closeBtn = document.getElementById('close-lab-modal-btn');
+    const cancelBtn = document.getElementById('cancel-lab-modal-btn');
+
+    function closeModal() {
+      if (modal) modal.style.display = 'none';
+    }
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) closeModal();
+      });
+    }
+
+    // Radio toggle highlight micro-interaction
+    const labels = modal.querySelectorAll('label');
+    labels.forEach(lbl => {
+      lbl.addEventListener('click', function() {
+        labels.forEach(l => {
+          l.classList.remove('border-primary/30', 'bg-primary-fixed/20');
+          l.classList.add('border-slate-200/90', 'bg-surface-container-low/50');
+          const radioDot = l.querySelector('.w-5.h-5');
+          if (radioDot) {
+            radioDot.className = 'w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0';
+            radioDot.innerHTML = '';
+          }
+        });
+        this.classList.remove('border-slate-200/90', 'bg-surface-container-low/50');
+        this.classList.add('border-primary/30', 'bg-primary-fixed/20');
+        const dot = this.querySelector('.w-5.h-5');
+        if (dot) {
+          dot.className = 'w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center shrink-0 bg-primary';
+          dot.innerHTML = '<span class="material-symbols-outlined text-[14px] text-on-primary font-bold">check</span>';
+        }
+      });
+    });
+  })();
+</script></body></html>
